@@ -2,7 +2,7 @@
 
 **Founder & Lead Developer @ SBV Limited**
 
-I am a freelance full-stack web developer and software engineer specializing in architecting custom, end-to-end digital platforms. I focus on building scalable web applications, seamless e-commerce experiences, and intuitive administrative tools that eliminate operational friction for businesses.
+I am a software developer specializing in architecting custom, end-to-end digital platforms. I focus on building scalable web applications, seamless e-commerce experiences, and intuitive administrative tools that eliminate operational friction for businesses.
 
 ### 🛠️ Tech Stack & Tools
 - **Frontend:** React, Next.js, JavaScript, HTML, CSS, Tailwind CSS, Framer Motion
