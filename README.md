@@ -1,6 +1,6 @@
 # Hi there, I'm Vegas 👋
 
-**Founder & Lead Developer @ SBV Limited**
+**Lead Developer @ SBV Limited**
 
 I am a software developer specializing in architecting custom, end-to-end digital platforms. I focus on building scalable web applications, seamless e-commerce experiences, and intuitive administrative tools that eliminate operational friction for businesses.
 
