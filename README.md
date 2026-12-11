@@ -1,21 +1,24 @@
-# Hi there, I'm Vegas 👋
+# Hi there👋, I'm Mogudu Joseph Vegas
 
-**A Software Developer**
+I'm a software developer building full-stack web apps, conversion-focused e-commerce platforms, and practical tools that solve real operational problems.
 
-I am a software developer specializing in architecting custom, end-to-end digital platforms. I focus on building scalable web applications, seamless e-commerce experiences, and intuitive administrative tools that eliminate operational friction for businesses.
+## Tech Stack & Tools
 
-### Tech Stack & Tools
 - **Frontend:** React, Next.js, JavaScript, HTML, CSS, Tailwind CSS, Framer Motion
 - **Backend & Database:** Node.js, Supabase, REST APIs
 - **Infrastructure & Tools:** Vercel, Cloudinary, Git
 - **Web3:** Solidity, Foundry (Smart Contract Auditing)
 
-### Featured Platforms & Case Studies
-*These represent production-level platforms designed, developed, and deployed by me.*
+## Featured Platforms & Case Studies
 
-- **[VECAN](https://vecan.com.ng)**: An AI-powered exam preparation platform for ICAN candidates featuring structured study materials and automated Claude API question generation.
-- **[Julz Craft](https://julzcraft.com.ng)**: A bespoke e-commerce web application featuring a dual-checkout flow (localized payment gateways & automated WhatsApp routing) and a custom admin dashboard.
+Production platforms I've designed, built, and deployed:
 
-### Let's Connect
-- **Portfolio:** https://vegazs.xyz
-- **LinkedIn:** https://www.linkedin.com/in/joseph-m-dev/
+- **[VECAN](https://vecan.com.ng):** An AI-powered exam preparation platform for ICAN candidates featuring structured study materials and automated Claude API question generation.
+- **[Vybe](https://vybe-pearl.vercel.app):** An event ticketing platform for parties, comedy shows, concerts, conferences, and seminars featuring Paystack webhook idempotency and atomic ticket count updates.
+- **[Julz Craft](https://julzcraft.com.ng):** A bespoke e-commerce web application featuring a dual-checkout flow (localized payment gateways & automated WhatsApp routing) and a custom admin dashboard.
+- **[Nenis Media](https://nenismedia.com.ng):** A luxury photography and cinematography portfolio website with paginated gallery browsing, custom domain setup, and search engine indexing.
+
+## Let's Connect
+
+- **Portfolio:** [vegazs.xyz](https://vegazs.xyz)
+- **LinkedIn:** [joseph-m-dev](https://www.linkedin.com/in/joseph-m-dev/)
