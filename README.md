@@ -1,4 +1,4 @@
-# Hi there👋, I'm Mogudu Joseph Vegas
+# Hi there👋  I'm Mogudu Joseph Vegas
 
 I'm a software developer building full-stack web apps, conversion-focused e-commerce platforms, and practical tools that solve real operational problems.
 
